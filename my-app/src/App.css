@@ -1,0 +1,14 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.rdr2-app {
+  background: linear-gradient(160deg, #080401 0%, #140900 50%, #080401 100%);
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8d5a3;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
